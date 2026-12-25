@@ -1,0 +1,15 @@
+﻿이름,조,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31
+A선생님,A조,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X
+B선생님,A조,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X
+C선생님,A조,X,D,D,N,N,X,X,D,D,N,N,X,X,D,연,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X
+D선생님,A조,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X
+E선생님,B조,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N
+F선생님,B조,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N
+G선생님,B조,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,연,D,N,N,X,X,D,D,N,N
+H선생님,B조,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N
+I선생님,C조,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D
+J선생님,C조,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D
+K선생님,C조,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D
+L선생님,C조,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D,N,N,X,X,D,D
+데이선생님1,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,X,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이
+데이선생님2,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,데이,X,데이,데이,데이,데이,데이,데이
